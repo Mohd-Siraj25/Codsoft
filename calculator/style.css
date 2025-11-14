@@ -1,0 +1,160 @@
+body{
+    padding: 0%;
+    margin: 0%;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(166, 166, 212);
+    overflow-x: hidden;
+}
+
+
+.calculatorbox{
+    align-content:center;
+    height: 720px;
+    width: 100%;
+    margin-left: 580px;
+}
+
+.calculator{
+    background-color: black;
+    height: 500px;
+    width: 400px;
+    border-radius: 25px;
+    align-content: center;
+    justify-content: center;
+    font-size: xx-large;
+    line-height: 60px;
+}
+
+.displaybox{
+    position: relative;
+    left: 80px;
+}
+
+#display{
+    height: 50px;
+    width: 220px;
+    background-color: black;
+    border: none;
+    color: white;
+    font-weight: 600;
+    font-size: x-large;
+    border: 2PX solid rgb(15, 232, 228);
+    border-radius: 15PX;
+    text-shadow:2px 0 rgb(15, 232, 228), -2px 0 rgb(15, 232, 228), 0 2px rgb(15, 232, 228), 0 -2px rgb(15, 232, 228),
+               1px 1px rgb(15, 232, 228), -1px -1px rgb(15, 232, 228), 1px -1px rgb(15, 232, 228), -1px 1px rgb(15, 232, 228);
+}
+
+.line1{
+    position: relative;
+    left: 80px;
+    line-height: 70px;
+}
+
+#l1{
+    height: 50px;
+    width: 50px;
+    background-color:rgb(6, 6, 36);
+    border-radius: 15px;
+    border: 2px solid rgb(15, 232, 228);
+    color: rgb(15, 232, 228);
+}
+.line2{
+    position: relative;
+    line-height: 70px;
+    left: 80px;
+}
+
+#l2{
+    height: 50px;
+    width: 50px;
+     border-radius: 15px;
+    border: 2px solid rgb(15, 232, 228);
+    color: white;
+    background-color:rgb(6, 6, 36);
+}
+
+#li2{
+    height: 50px;
+    width: 50px;
+    border-radius: 15px;
+    border: 2px solid rgb(15, 232, 228);
+    color: rgb(15, 232, 228);
+    background-color:rgb(6, 6, 36);
+}
+
+.line3{
+    position: relative;
+    line-height: 70px;
+    left: 80px;
+}
+
+#l3{
+    height: 50px;
+    width: 50px;
+     border-radius: 15px;
+    border: 2px solid rgb(15, 232, 228);
+    color: white;
+    background-color:rgb(6, 6, 36);
+}
+
+#li3{
+    height: 50px;
+    width: 50px;
+    border-radius: 15px;
+    border: 2px solid rgb(15, 232, 228);
+    color: rgb(15, 232, 228);
+    background-color:rgb(6, 6, 36);
+}
+
+.line4{
+    position: relative;
+    left: 80px;
+    line-height: 60px;
+}
+
+#l4{
+    height: 50px;
+    width: 50px;
+     border-radius: 15px;
+    border: 2px solid rgb(15, 232, 228);
+    color: white;
+    background-color:rgb(6, 6, 36);
+}
+
+#li4{
+    height: 50px;
+    width: 50px;
+    border-radius: 15px;
+    border: 2px solid rgb(15, 232, 228);
+    color: rgb(15, 232, 228);
+    background-color:rgb(6, 6, 36);
+}
+
+.line5{
+    position: relative;
+    line-height: 60px;
+    left: 80px;
+}
+
+#l5{
+    height: 50px;
+    width: 50px;
+     border-radius: 15px;
+    border: 2px solid rgb(15, 232, 228);
+    color: white;
+    background-color:rgb(6, 6, 36);
+}
+
+#equal{
+    height: 50px;
+    width: 110px;
+     border-radius: 15px;
+    border: 2px solid rgb(15, 232, 228);
+    color:rgb(15, 232, 228);    
+    background-color:rgb(6, 6, 36);
+}
+
+#l1:hover,#l2:hover,#l3:hover,#l4:hover,#l5:hover,#l6:hover,#li3:hover,#li4:hover,#equal:hover,#li2:hover{
+    transform: scale(1.2);
+}
+
